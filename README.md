@@ -11,7 +11,10 @@
 </h3>
 
 <p align="center">
-  <em>Turning unstructured financial data, credit covenants & transaction flows into high-conviction decisions.</em>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1000&color=00E5E0&center=true&vCenter=true&width=760&lines=Turning+unstructured+financial+data+into+high-conviction+decisions.;Credit+Risk+Modeling+%E2%80%A2+Lending+Analytics+%E2%80%A2+Applied+LLM+Workflows;Building+Decoded+Deals+%26+Bodhidharman"
+    alt="Typing Tagline"
+  />
 </p>
 
 <p align="center">
@@ -19,7 +22,7 @@
     <img src="https://img.shields.io/badge/Live%20Platform-Decoded%20Deals-00E5E0?style=for-the-badge&logo=vercel&logoColor=071120" alt="Decoded Deals" />
   </a>
   <a href="https://www.linkedin.com/company/bodhidharman/" target="_blank">
-    <img src="https://img.shields.io/badge/freelance-Bodhidharman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Bodhidharman" />
+    <img src="https://img.shields.io/badge/Venture-Bodhidharman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Bodhidharman" />
   </a>
   <a href="https://www.linkedin.com/in/brijesh007/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-009E9D?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -31,6 +34,8 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Birjesh786&label=Profile%20Views&color=009E9D&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/badge/AML%2FKYC%20Benchmark-~99%25%20Accuracy-0E2A47?style=flat-square&labelColor=070D18" alt="AML KYC Benchmark" />
+  <img src="https://img.shields.io/badge/Domain-Credit%20Risk%20%26%20Applied%20AI-00E5E0?style=flat-square&labelColor=070D18" alt="Domain" />
 </p>
 
 ---
@@ -39,102 +44,38 @@
 
 Fintech Analyst and AI Product Builder operating at the intersection of **Credit Risk Modeling**, **Lending Analytics**, and **Applied Machine Learning Workflows**. Focused on bringing engineering discipline to finance by turning financial statements, bank ledgers, and credit covenants into automated underwriting and decision infrastructure.
 
-- 🏦 **Specialization:** Credit underwriting, lending analytics, borrower risk segmentation, DSCR / liquidity stress-testing.
-- 🚀 **Flagship Platform:** **[Decoded Deals & Synthesis](https://deal-decoding.vercel.app/)** — Real-time automated financial document deconstruction, term sheet analysis, and covenant tracking.
-- 🏛️ **Venture Framework:** **[Bodhidharman](https://www.linkedin.com/company/bodhidharman/)** — Building practical systems that combine AI + Data + Finance + Automation.
-- 🛡️ **Operational Track Record:** Ex-Jumio Corporation — scaled AML/KYC identity verification pipelines, anti-fraud evaluation, and curated ML datasets with ~99% accuracy benchmarks.
-
----
-
-## 🛠️ Core Capabilities & Tech Stack
-
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4>🏦 Credit Risk & Lending Intelligence</h4>
-      <ul>
-        <li><strong>Underwriting:</strong> Financial statement spread analysis, debt service coverage (DSCR), cash flow health</li>
-        <li><strong>Risk Modeling:</strong> Borrower segmentation, probability of default indicators, covenant monitoring</li>
-        <li><strong>Document Intelligence:</strong> Automated credit memo creation and term sheet synthesis</li>
-      </ul>
+      <h4>🚀 Flagship Live Platform</h4>
+      <a href="https://deal-decoding.vercel.app/"><strong>Decoded Deals &amp; Synthesis</strong></a> <code>LIVE</code><br/><br/>
+      Real-time automated financial document deconstruction, term sheet analysis, bank ledger parsing, and covenant tracking for faster credit decisions.
     </td>
     <td width="50%" valign="top">
-      <h4>📊 Data Engineering & Analytics</h4>
-      <ul>
-        <li><strong>Languages & Databases:</strong> Python (Pandas, NumPy), SQL (Advanced analytical queries)</li>
-        <li><strong>BI & Visualization:</strong> Power BI (DAX modeling), Tableau, Microsoft Fabric</li>
-        <li><strong>Analytics:</strong> Time-series volatility modeling, liquidity distribution curves, anomaly detection</li>
-      </ul>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🤖 Applied AI & Workflow Automation</h4>
-      <ul>
-        <li><strong>Predictive ML:</strong> Scikit-Learn regression & classification for financial asset valuation</li>
-        <li><strong>NLP & LLM Systems:</strong> Vector search & information extraction from credit agreements</li>
-        <li><strong>Agentic Pipelines:</strong> Human-in-the-loop autonomous financial workflows</li>
-      </ul>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🛡️ Trust, Compliance & Governance</h4>
-      <ul>
-        <li><strong>Risk Detection:</strong> Synthetic identity checks & anti-fraud transaction screening</li>
-        <li><strong>Compliance:</strong> AML, KYC, cross-border document authenticity validation</li>
-        <li><strong>Deployment:</strong> Vercel, Git/GitHub, structured pipeline testing</li>
-      </ul>
+      <h4>🏛️ Venture &amp; Track Record</h4>
+      <a href="https://www.linkedin.com/company/bodhidharman/"><strong>Bodhidharman</strong></a> <code>ACTIVE</code><br/><br/>
+      Building practical systems combining <strong>AI + Data + Finance + Automation</strong>. Backed by Ex-Jumio experience scaling AML/KYC &amp; anti-fraud ML pipelines to <strong>~99% accuracy</strong>.
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Financial%20Modeling-009E9D?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+<details>
+  <summary><strong>🔍 Click to expand: How I Build Credit &amp; AI Decision Systems</strong></summary>
+  <br/>
+  <ul>
+    <li><strong>Credit Underwriting:</strong> Financial statement spreads, DSCR &amp; liquidity stress-testing, borrower risk segmentation, and automated credit memos.</li>
+    <li><strong>Applied LLM &amp; NLP Pipelines:</strong> Vector search &amp; structured extraction over dense credit agreements and term sheets with human-in-the-loop verification.</li>
+    <li><strong>Trust &amp; Compliance:</strong> Synthetic identity detection, AML/KYC screening, and cross-border document authenticity validation.</li>
+  </ul>
+</details>
 
 ---
 
-## 🚀 Featured Analytical Repositories
+## 🧠 Decision Infrastructure Flow
 
-| Engine / Project | Core Domain | Focus & Impact |
-| :--- | :---: | :--- |
-| ⚡ **[Decoded Deals Platform](https://deal-decoding.vercel.app/)** | `Fintech AI` | Production platform synthesizing term sheets, credit agreements, and bank ledgers in real-time. |
-| 📈 **[Quantitative Trading & Price Prediction](https://github.com/Birjesh786/Project-s--ML-DL-NLP-LLM)** | `ML / Quant` | Momentum & volatility indicators engineered over equities market history with cross-validation. |
-| 📊 **[Cryptocurrency Market Intelligence](https://github.com/Birjesh786/Crypto-Currency_Dashboard)** | `Power BI` | Interactive DAX analytics deconstructing 24h/7d liquidity volume shifts and asset volatility. |
-| 💻 **[Valuation & Hardware Price Predictor](https://github.com/Birjesh786/Laptop-Price-Predictor)** | `Scikit-Learn` | Supervised regression architecture with one-hot encoding across hardware spec variations. |
-| 🚗 **[Automotive Performance BI](https://github.com/Birjesh786/Car_Dashboard)** | `Analytics BI` | Drill-down manufacturer distribution benchmarking and price-to-performance segmentation. |
-
----
-
-
-
----
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://deal-decoding.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Live%20Platform-Decoded%20Deals-00E5E0?style=for-the-badge&logo=vercel&logoColor=071120" alt="Platform" />
-  </a>
-  <a href="https://www.linkedin.com/in/brijesh007/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.linkedin.com/company/bodhidharman/" target="_blank">
-    <img src="https://img.shields.io/badge/freelance-Bodhidharman-009E9D?style=for-the-badge&logo=linkedin&logoColor=white" alt="Bodhidharman" />
-  </a>
-  <a href="mailto:hire.brijesh@gmail.com">
-    <img src="https://img.shields.io/badge/Email-hire.brijesh%40gmail.com-009E9D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:070D18,45:0E2A47,80:009E9D,100:00E5E0&height=100&section=footer"
-    width="100%"
-    alt="Footer"
-  />
-</p>
+```mermaid
+flowchart LR
+    A["📄 Unstructured Inputs<br/>Term Sheets • Bank Ledgers • Covenants"] --> B["🤖 AI & NLP Layer<br/>LLM Parsing • Vector Search"]
+    B --> C["🏦 Credit Risk Engine<br/>DSCR • PD Indicators • Stress Tests"]
+    C --> D["🛡️ Trust & Governance<br/>AML / KYC • Fraud Screening"]
+    D --> E["⚡ High-Conviction Output<br/>Credit Memos & Deal Synthesis"]
